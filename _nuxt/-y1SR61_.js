@@ -1,0 +1,1 @@
+import{a as s,h as r,Q as t,K as n}from"./DPEk7sZe.js";const o={};function a(e,c){return n(),r("th",null,[t(e.$slots,"default")])}const _=Object.assign(s(o,[["render",a]]),{__name:"ProseTh"});export{_ as default};

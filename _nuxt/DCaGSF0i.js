@@ -1,1 +1,0 @@
-import{a as s,h as o,Q as r,K as n}from"./CGb72Ftu.js";const t={};function a(e,c){return n(),o("ol",null,[r(e.$slots,"default")])}const _=Object.assign(s(t,[["render",a]]),{__name:"ProseOl"});export{_ as default};

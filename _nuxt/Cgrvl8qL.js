@@ -1,1 +1,0 @@
-import{a as r,h as n,Q as o,K as s}from"./CGb72Ftu.js";const t={};function a(e,c){return s(),n("strong",null,[o(e.$slots,"default")])}const _=Object.assign(r(t,[["render",a]]),{__name:"ProseStrong"});export{_ as default};

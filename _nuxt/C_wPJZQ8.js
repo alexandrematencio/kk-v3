@@ -1,1 +1,0 @@
-import{a as o,h as t,Q as s,K as c}from"./CGb72Ftu.js";const r={};function n(e,a){return c(),t("blockquote",null,[s(e.$slots,"default")])}const _=Object.assign(o(r,[["render",n]]),{__name:"ProseBlockquote"});export{_ as default};
