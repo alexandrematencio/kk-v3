@@ -1,0 +1,1 @@
+import{a,h as s,Q as r,K as t}from"./CGb72Ftu.js";const n={};function o(e,c){return t(),s("table",null,[r(e.$slots,"default")])}const _=Object.assign(a(n,[["render",o]]),{__name:"ProseTable"});export{_ as default};
